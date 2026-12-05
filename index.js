@@ -34,7 +34,7 @@ for (const file of eventFiles) {
   }
 }
 
-// Load the commands files on startup
+// Load the commands files on startup.
 client.commands = new Collection();
 const commandsPath = path.join(__dirname, "commands");
 const commandFiles = fs
