@@ -8,7 +8,7 @@ const { DISCORD_TOKEN: token, MONGODB_SRV: database } = process.env;
 // Require the necessary discord.js classes
 const { Client, GatewayIntentBits, Collection } = require("discord.js");
 
-// Create a new client instance
+// Create a new client instance.
 const client = new Client({
   intents: [
     GatewayIntentBits.Guilds,
